@@ -1,71 +1,63 @@
-# Nota - Notes App
+<div align="center">
+  <img src="./assets/repo-banner.svg" alt="Nota Notes App Banner" width="100%" />
+  <br /><br />
+  <img src="assets/images/Nota App Logo - Sleek and Minimalist.png" width="140" alt="Nota App Logo"/>
+</div>
 
-A beautifully designed and feature-rich notes application built with Flutter. Nota provides a seamless experience for creating, managing, and organizing your thoughts and ideas. With a clean user interface, smooth animations, and local data persistence, it's your perfect digital notebook.
+# Nota — Notes App
 
-## Features
+**Nota** is an offline-first, dark-themed Flutter notes application powered by **Hive** local persistence and **BLoC / Cubit** state management, featuring color-coded notes, instant keyword search, and staggered list animations.
 
-*   **Create, Read, Update, & Delete (CRUD):** Full functionality to manage your notesEffortlessly.
-*   **Color-Coded Notes:** Assign different colors to your notes for better organization and visual appeal using a vibrant color palette.
-*   **Powerful Search:** Quickly find any note by searching for keywords in the title or content.
-*   **Local Storage:** All your notes are securely stored on your device using **Hive**, ensuring fast access and offline availability.
-*   **Elegant UI & Animations:** Experience a modern interface with engaging animations, including a beautiful splash screen and staggered list animations for a fluid user experience.
-*   **State Management with BLoC:** Built with the BLoC (Business Logic Component) pattern for predictable and scalable state management.
+---
 
-## Technologies Used
+## Implemented Features
 
-*   **Framework:** Flutter
-*   **State Management:** `flutter_bloc`
-*   **Local Database:** `hive` & `hive_flutter`
-*   **UI & Animations:** `flutter_staggered_animations`, `flutter_svg`
-*   **Utilities:** `get` for snackbars and navigation.
-*   **Development Tool:** `device_preview` for responsive UI testing.
+- **Offline CRUD (`NotesCubit` & `Hive`):** Create, read, update, and delete `NoteModel` records stored locally in `notes_box` (`@HiveType(typeId: 0)`).
+- **Color-Coded Organization:** Assign custom palette colors during note creation (`BottomSheet`) and editing (`EditNoteScreen`).
+- **Instant Search (`SearchScreen`):** Filter notes dynamically by matching keywords across titles and content.
+- **Dark UI & Animations:** Animated `SplashScreen` (fade, scale, background color transitions) and `flutter_staggered_animations` note feed.
+
+---
+
+## Tech Stack
+
+| Category | Packages |
+| --- | --- |
+| **Framework & SDK** | Flutter, Dart `^3.8.1` |
+| **State Management** | `flutter_bloc`, `bloc`, `equatable` |
+| **Local Persistence** | `hive`, `hive_flutter`, `hive_generator`, `build_runner` |
+| **UI & Utilities** | `flutter_staggered_animations`, `flutter_svg`, `get`, `modal_progress_hud_nsn`, `device_preview` |
+
+---
 
 ## Project Structure
 
-The project follows a clean architecture, separating concerns for better maintainability and scalability.
-
-```
+```text
 lib/
-├── bussines_logic/  # BLoC/Cubit for state management (NotesCubit)
-├── constants/       # Application-wide constants (e.g., color palettes)
-├── data/            # Data models (NoteModel) and Hive database logic
-├── presentation/    # UI Layer
-│   ├── screens/     # Main screens of the app (HomeScreen, EditNoteScreen, etc.)
-│   └── widgets/     # Reusable UI components
-├── main.dart        # Main entry point of the application
-└── bloc_observer.dart # Observes BLoC state changes for debugging
+├── bloc_observer.dart
+├── main.dart                           # Hive init, NoteModelAdapter registration, dark theme
+├── bussines_logic/cubits/cubit/        # NotesCubit & NotesCubitState
+├── constants/app_constants.dart
+├── data/
+│   ├── helpers/helper_functions.dart
+│   └── models/note_model.dart          # HiveObject model + note_model.g.dart
+└── presentation/
+    ├── screens/                        # SplashScreen, HomeScreen, EditNoteScreen, SearchScreen
+    └── widgets/                        # Home, Edit, Search, and Splash modular widgets
 ```
+
+---
 
 ## Getting Started
 
-To get a local copy up and running, follow these simple steps.
+```bash
+flutter pub get
+dart run build_runner build --delete-conflicting-outputs
+flutter run
+```
 
-### Prerequisites
+---
 
-*   Flutter SDK installed on your machine. You can find installation instructions [here](https://flutter.dev/docs/get-started/install).
+## Author
 
-### Installation
-
-1.  **Clone the repository:**
-    ```sh
-    git clone https://github.com/Moatasem-Official/Notes_App.git
-    ```
-
-2.  **Navigate to the project directory:**
-    ```sh
-    cd Notes_App
-    ```
-
-3.  **Install dependencies:**
-    ```sh
-    flutter pub get
-    ```
-
-4.  **Run the Hive code generator:**
-    ```sh
-    flutter packages pub run build_runner build
-    ```
-
-5.  **Run the application:**
-    ```sh
-    flutter run
+**Moatasem Nagy** — Mobile Software Engineer ([GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/))
