@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/repo-banner.svg" alt="Nota Notes App Banner" width="100%" />
   <br /><br />
-  <img src="assets/images/Nota%20App%20Logo%20-%20Sleek%20and%20Minimalist.png" width="140" alt="Nota App Logo" />
+  <img src="./assets/readme-logo.png" width="92" alt="Nota App Logo" />
 </div>
 
 # Nota — Notes App
