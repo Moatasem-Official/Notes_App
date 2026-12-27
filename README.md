@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/repo-banner.svg" alt="Nota Notes App Banner" width="100%" />
   <br /><br />
-  <img src="assets/images/Nota App Logo - Sleek and Minimalist.png" width="140" alt="Nota App Logo"/>
+  <img src="assets/images/Nota%20App%20Logo%20-%20Sleek%20and%20Minimalist.png" width="140" alt="Nota App Logo" />
 </div>
 
 # Nota — Notes App
@@ -61,4 +61,4 @@ flutter run
 ## Author
 
 **Moatasem Nagy** — Mobile Software Engineer (Flutter · Dart · iOS & Android)  
-[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · `moatasemnagy3@gmail.com`
+[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · [moatasemnagy3@gmail.com](mailto:moatasemnagy3@gmail.com)
